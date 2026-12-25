@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+dataset/
+synthetic_dataset/
+generated/
+*.wav
+*.mp3
+*.mov
+*.mp4
+*.elf
+*.hex
+*.o
+*.eep
