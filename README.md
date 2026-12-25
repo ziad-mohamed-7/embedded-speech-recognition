@@ -36,7 +36,3 @@ Synthetic template self-classification is not a measurement of recognition accur
 ## Reproducibility note
 
 The supplied training code uses fixed DC bias (125), ungated absolute deviation and adjacent-sample zero crossings. The supplied firmware instead computes the mean DC centre, applies a 35-unit noise gate and multiplies the ZCR difference by 100 before calculating distance. These versions are archived as supplied. Before regenerating firmware templates or claiming measured accuracy, align the offline feature extraction and classifier with the target firmware, then evaluate on independent audio recordings.
-
-## Team and privacy
-
-This is a collaborative student project. Source files are preserved from the shared project folder; individual task attribution is not yet confirmed. Private recordings, demonstration videos and student contact details are not included. Obtain teammates' approval before making the repository public or assigning a license.
